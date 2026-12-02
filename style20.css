@@ -1,0 +1,71 @@
+body {
+    font-family: 'Sarabun', sans-serif;
+    background-color: #fde8d7;
+    margin: 0;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 6px solid #f25c2a;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: #f25c2a;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: bold;
+    color: #333333;
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input[type="radio"] {
+    margin-left: 10px;
+    margin-right: 4px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+button[type="submit"] {
+    background-color: #f25c2a;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+button[type="reset"] {
+    background-color: #eeeeee;
+    color: #333333;
+}
