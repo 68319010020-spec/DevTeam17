@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ฟอร์มสมัครงานวิ่ง</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3e8ff;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 550px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 20px;
+            border-top: 7px solid #b794f4;
+            box-shadow: 0 8px 25px rgba(120, 80, 160, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #9670d5;
+            font-size: 25px;
+        }
+
+        label {
+            display: inline-block;
+            margin-top: 12px;
+            color: #553c80;
+            font-weight: bold;
+        }
+
+        input, select {
+            margin-top: 8px;
+            padding: 11px;
+            border: 1px solid #d6bcfa;
+            border-radius: 10px;
+            background-color: #faf5ff;
+        }
+
+        .tx,
+        input[type="number"],
+        input[type="tel"],
+        input[type="email"] {
+            width: 95%;
+        }
+
+        button {
+            background-color: #a78bfa;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #805ad5;
+        }
+
+        button[type="reset"] {
+            background-color: #e9d5ff;
+            color: #553c80;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>ฟอร์มใบสมัครงานวิ่ง Singburi Mini Marathon</h1>
+    <h1>หัวหน้าทีม สุชัญสินี</h1>
+
+    <form action="register_run.php" method="post">
+
+        <label>ชื่อ-นามสกุล:</label>
+        <input class="tx" type="text" name="fullname" placeholder="กรอกชื่อ-นามสกุล" required><br><br>
+
+        <label>อายุ:</label>
+        <input type="number" name="age" min="10" max="100" required> ปี
+        <br><br>
+
+        <label>เพศ:</label>
+        <input type="radio" name="gender" value="male"> ชาย
+        <input type="radio" name="gender" value="female"> หญิง
+        <br><br>
+
+        <label>หมายเลขโทรศัพท์:</label>
+        <input type="tel" name="phone" placeholder="เช่น 0812345678" required>
+        <br><br>
+
+        <label>อีเมล:</label>
+        <input type="email" name="email" placeholder="example@email.com">
+        <br><br>
+
+        <label>ประเภทการวิ่ง:</label>
+        <select name="distance" required>
+            <option value="">-- กรุณาเลือก --</option>
+            <option value="3km">ระยะทาง 3 กิโลเมตร</option>
+            <option value="5km">ระยะทาง 5 กิโลเมตร</option>
+        </select>
+        <br><br>
+
+        <label>ขนาดเสื้อ:</label>
+        <select name="size" required>
+            <option value="">-- เลือกขนาดเสื้อ --</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+        </select>
+        <br><br>
+
+        <button type="submit">ส่งใบสมัคร</button>
+        <button type="reset">ยกเลิก</button>
+    </form>
+</div>
+</body>
+</html>
