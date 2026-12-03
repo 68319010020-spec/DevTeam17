@@ -1,71 +1,80 @@
+/* ตั้งค่าพื้นฐานของหน้าเว็บ (เปลี่ยนพื้นหลังเป็นสีเขียวมิ้นต์อ่อน) */
 body {
-    font-family: 'Sarabun', sans-serif;
-    background-color: #fde8d7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8f5e9;
     margin: 0;
     padding: 30px 15px;
-    display: flex;
-    justify-content: center;
+    color: #2e3b32;
 }
 
+/* กล่องฟอร์มหลัก (เพิ่มขอบมนและเงาให้ดูมีมิติ) */
 .container {
+    max-width: 500px;
+    margin: 0 auto;
     background-color: #ffffff;
-    width: 100%;
-    max-width: 480px;
-    padding: 30px;
-    border-radius: 12px;
-    border-top: 6px solid #f25c2a;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(27, 94, 32, 0.15);
+    border-top: 6px solid #2e7d32;
 }
 
+/* หัวข้อหลัก (เปลี่ยนเป็นสีเขียวเข้ม) */
 h1 {
-    color: #f25c2a;
     text-align: center;
+    color: #1b5e20;
     font-size: 22px;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
+/* ป้ายกำกับชื่อช่องกรอกข้อมูล */
 label {
     font-weight: bold;
-    color: #333333;
+    color: #2e7d32;
     display: inline-block;
     margin-bottom: 6px;
 }
 
+/* ช่องกรอกข้อความ ตัวเลข อีเมล และตัวเลือก */
 input[type="text"],
 input[type="number"],
 input[type="tel"],
 input[type="email"],
-select,
-textarea {
+select {
     width: 100%;
-    padding: 10px;
-    border: 1px solid #dcdcdc;
-    border-radius: 6px;
+    padding: 10px 12px;
+    border: 1.5px solid #a5d6a7;
+    border-radius: 8px;
     box-sizing: border-box;
-    font-size: 14px;
-}
-
-input[type="radio"] {
-    margin-left: 10px;
-    margin-right: 4px;
-}
-
-button {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 6px;
     font-size: 15px;
-    cursor: pointer;
-    margin-right: 8px;
+    background-color: #f9fbf9;
+    transition: border-color 0.3s;
 }
 
-button[type="submit"] {
-    background-color: #f25c2a;
-    color: #ffffff;
+/* เอฟเฟกต์เมื่อคลิกพิมพ์ในช่องกรอก */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2e7d32;
+    background-color: #ffffff;
+}
+
+/* ปุ่มกดส่งฟอร์ม (เพิ่มสไตล์ปุ่มสีเขียวไล่เฉด) */
+input[type="submit"],
+button {
+    width: 100%;
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
     font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
 }
 
-button[type="reset"] {
-    background-color: #eeeeee;
-    color: #333333;
+input[type="submit"]:hover,
+button:hover {
+    background-color: #1b5e20;
 }
